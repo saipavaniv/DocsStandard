@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Storage
+backend/storage/uploads/*
+backend/storage/processed/*
+backend/storage/temp/*
+backend/storage/audit_logs/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/processed/.gitkeep
+!backend/storage/temp/.gitkeep
+!backend/storage/audit_logs/.gitkeep
+
+# Database
+*.db
+*.sqlite3
+
+# Frontend
+node_modules/
+dist/
+
+# System
+.DS_Store
+Thumbs.db
